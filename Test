@@ -1,0 +1,52 @@
+<!-- Twitter Card Meta Tags -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PPqom94274"> <!-- استبدل بحسابك -->
+<meta name="twitter:title" content="نيج ام طيرّ السعودية😍🥒"> <!-- تغيير العنوان -->
+<meta name="twitter:description" content="وصف مختصر للمحتوى"> <!-- تغيير الوصف -->
+<meta name="twitter:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitOgha6dgerZQa7WeVziz4_8QrwrfAYXCCJnLhQuMoRhpbkzdz3g08A2UzFYFijUVdm048AjOzVSNq3T7BA1nvhQWU56-5-0t-vvjjqttUi6obv_mNmitMtlL64jiGdANVnWuEU05d7DyyToOGcS7IHxNnbv8976-JxDIWvRBhuLGf_heoLl9nkpadbt5p/s985/1000202381.jpg"> <!-- أهم جزء! -->
+
+<!-- Open Graph Meta Tags (للفيسبوك وغيرها) -->
+<meta property="og:title" content="عنوان منشورك الجذاب">
+<meta property="og:description" content="وصف مختصر للمحتوى">
+<meta property="og:image" content="رابط_الصورة_المباشر.jpg">
+<meta property="og:url" content="رابط-المنشور-الكامل">
+<meta property="og:type" content="website">
+
+
+<script type="text/javascript">
+
+  // الوقت قبل التحويل (بالمللي ثانية)
+
+  var redirectTime = 1000; // 2 ثانية - يمكنك تغيير القيمة بين 1000 و3000
+
+  
+
+  // الرابط الذي سيتم التحويل إليه
+
+  var redirectUrl = "https://ahaapp.net/4fP4Ifx"; // استبدل هذا برابطك المطلوب
+
+  
+
+  // تأخير التحويل
+
+  setTimeout(function() {
+
+    window.location.href = redirectUrl;
+
+  }, redirectTime);
+
+  
+
+  // إظهار رسالة للزائر (اختياري)
+
+  document.write("<p style='text-align:center;font-family:Arial;color:#333;'>جاري تحويلك إلى الوجهة المطلوبة، الرجاء الانتظار...</p>");
+
+</script>
+
+<noscript>
+
+  <meta http-equiv="refresh" content="2;url=https://ahaapp.net/4fP4Ifx">
+
+  <p style="text-align:center;font-family:Arial;color:#333;">إذا لم يتم تحويلك تلقائياً، <a href="https://ahaapp.net/4fP4Ifx">اضغط هنا</a>.</p>
+
+</noscript>
